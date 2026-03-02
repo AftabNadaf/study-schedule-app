@@ -40,11 +40,11 @@ export default function App() {
 
         {meta && (
           <div className="app-header__rules">
-            <span>⏱ Max {meta.dailyLimitMinutes} min/day</span>
+            <span> Max {meta.dailyLimitMinutes} min/day</span>
             <span className="app-header__sep">·</span>
-            <span>📐 {meta.thresholdMinutes} min threshold</span>
+            <span> {meta.thresholdMinutes} min threshold</span>
             <span className="app-header__sep">·</span>
-            <span>📅 Mon – Fri only</span>
+            <span> Mon – Fri only</span>
             {holidayCount > 0 && (
               <>
                 <span className="app-header__sep">·</span>
